@@ -1,8 +1,6 @@
-# profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Mobile-150-(1)
-# profile-update-interval: 1
-# Date/Time: 2026-11-28 / 10:01 (Moscow)
-# Количество: 27
-# For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
+#profile-title: ꧁сунжа꧂
+#profile-update-interval: 2
+#announce: base64:8J+VkCDQntCx0L3QvtCy0LvQtdC90L46IDIwMjYtMDUtMjYgMDk6NDIgVVRDCgrwn5OWINCY0L3RgdGC0YDRg9C60YbQuNGPINC/0L7QtNC60LvRjtGH0LXQvdC40Y86CjHvuI/ig6MgINCe0LHQvdC+0LLQuNGC0Ywg0L/QvtC00L/QuNGB0LrRgyAo8J+UhCkgfCAy77iP4oOjICDQn9C40L3QsyDRgdC10YDQstC10YDQvtCyICjwn5WSKQoz77iP4oOjICDQktGL0LHRgNCw0YLRjCDQsdGL0YHRgtGA0YvQuSAo0LzQtdC90YzRiNC1IG1zKSB8IDTvuI/ig6MgINCf0L7QtNC60LvRjtGH0LjRgtGM0YHRjyAo4pyFKQoK
 
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@185.178.208.140:443?security=tls&sni=help.cs-on.ru&alpn=http%2F1.1&type=ws&host=locationfree.icu&path=%2Fuseraction%2Fcollect%2F33de51ecdc75%2F&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
 vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@185.178.208.140:443?security=tls&sni=help.cs-on.ru&alpn=http%2F1.1&type=ws&host=locationfree.icu&path=%2Fuseraction%2Fcollect%2F33de51ecdc75%2F&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
