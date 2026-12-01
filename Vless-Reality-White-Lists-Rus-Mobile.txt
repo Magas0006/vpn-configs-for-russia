@@ -1,22 +1,8 @@
-# profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Mobile-150-(1)
-# profile-update-interval: 1
-# Date/Time: 2026-12-01 / 12:26 (Moscow)
-# Количество: 150
-# For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
+#profile-👑꧁༺СУНЖА༻꧂👑
+#profile-update-interval: 2
+#announce: base64:8J+VkCDQntCx0L3QvtCy0LvQtdC90L46IDIwMjYtMDUtMjYgMDk6NDIgVVRDCgrwn5OWINCY0L3RgdGC0YDRg9C60YbQuNGPINC/0L7QtNC60LvRjtGH0LXQvdC40Y86CjHvuI/ig6MgINCe0LHQvdC+0LLQuNGC0Ywg0L/QvtC00L/QuNGB0LrRgyAo8J+UhCkgfCAy77iP4oOjICDQn9C40L3QsyDRgdC10YDQstC10YDQvtCyICjwn5WSKQoz77iP4oOjICDQktGL0LHRgNCw0YLRjCDQsdGL0YHRgtGA0YvQuSAo0LzQtdC90YzRiNC1IG1zKSB8IDTvuI/ig6MgINCf0L7QtNC60LvRjtGH0LjRgtGM0YHRjyAo4pyFKQoK
 
-vless://bbc8e4ce-0e3f-4ba7-b9b4-1d0ac34e83dc@83.166.238.5:443?flow=xtls-rprx-vision&security=reality&sni=fi2.stich.my&fp=firefox&pbk=Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU&sid=305321c34191f1f3#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5B%2ACIDR%5D%20VK
-vless://e460e7b2-a146-4468-87ed-52510b2caae6@168.113.252.102:9831?pbk=bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU&security=reality&serviceName=grpc-tunnel&sid=aa&sni=dl.google.com&type=grpc&fp=firefox#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B%2ACIDR%5D
-vless://7dd69047-047e-422e-a2ba-ed773c34fd1a@37.18.15.127:444?fp=edge&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&security=reality&serviceName=grpc&sni=passport.yandex.ru&type=grpc#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D%20CDN
-vless://7dd69047-047e-422e-a2ba-ed773c34fd1a@37.18.15.127:444?pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&security=reality&serviceName=grpc&sni=passport.yandex.ru&type=grpc&fp=firefox#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D%20CDN
-vless://7dd69047-047e-422e-a2ba-ed773c34fd1a@37.18.15.127:444?pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&security=reality&serviceName=grpc&sni=passport.yandex.ru&type=grpc&fp=ios#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D%20CDN
-vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@176.108.245.73:443?encryption=none&flow=xtls-rprx-vision&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&security=reality&sid=a9dc98a7dc87a7dc&sni=pawuk.belka.tv&type=tcp&fp=edge#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%20%5B%2ACIDR%5D
-vless://1b7ee703-fa08-4305-8469-ae3e30e61e44@176.108.245.73:443?encryption=none&flow=xtls-rprx-vision&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&security=reality&sid=a9dc98a7dc87a7dc&sni=pawuk.belka.tv&type=tcp&fp=ios#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%20%5B%2ACIDR%5D
-vless://e460e7b2-a146-4468-87ed-52510b2caae6@176.108.250.213:9881?pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabbccdd&sni=dl.google.com&type=grpc&fp=edge#%F0%9F%87%A9%F0%9F%87%B0%20Denmark%20%5B%2ACIDR%5D
-vless://e460e7b2-a146-4468-87ed-52510b2caae6@176.108.250.213:9881?pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sid=aabbccdd&sni=dl.google.com&type=grpc&fp=firefox#%F0%9F%87%A9%F0%9F%87%B0%20Denmark%20%5B%2ACIDR%5D
-vless://e460e7b2-a146-4468-87ed-52510b2caae6@45.132.176.63:9881/?type=grpc&encryption=none&flow=&serviceName=grpc-tunnel&sni=dl.google.com&fp=qq&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabbccdd#%F0%9F%87%A9%F0%9F%87%B0%20Denmark%20%5B%2ACIDR%5D
-vless://e460e7b2-a146-4468-87ed-52510b2caae6@45.132.176.63:9881?pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&security=reality&serviceName=grpc-tunnel&sni=dl.google.com&type=grpc&fp=edge#%F0%9F%87%A9%F0%9F%87%B0%20Denmark%20%5B%2ACIDR%5D
-vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@168.113.141.142:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=frames.larchstatic.com&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM&sid=8c5d1aac44870976&fp=qq#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%5B%2ACIDR%5D
-vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@168.113.141.142:443?security=reality&flow=xtls-rprx-vision&sni=frames.larchstatic.com&type=tcp&fp=firefox&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM&sid=8c5d1aac44870976#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%5B%2ACIDR%5D
+
 vless://21b483a0-7463-48a5-b586-b45c75746bfe@83.171.241.198:443?encryption=none&flow=xtls-rprx-vision&pbk=QMeLTdN_Y2aTOFgK60hpVFRGi9DHMciGTp1JHAytFnk&security=reality&sid=c47890ee1df3f1a8&sni=2988fct.fi19.h1clayd.shop&type=tcp&fp=edge#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B%2ACIDR%5D
 vless://21b483a0-7463-48a5-b586-b45c75746bfe@83.171.241.198:443?encryption=none&flow=xtls-rprx-vision&pbk=QMeLTdN_Y2aTOFgK60hpVFRGi9DHMciGTp1JHAytFnk&security=reality&sid=c47890ee1df3f1a8&sni=2988fct.fi19.h1clayd.shop&type=tcp&fp=safari#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B%2ACIDR%5D
 vless://4e2534df-7edd-40a7-9da9-9e8eb80cd4e9@46.149.68.20:2101?encryption=none&flow=xtls-rprx-vision&pbk=4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U&security=reality&sid=af6bd9c40ec3b19b&sni=ads.x5.ru&type=tcp&fp=random#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
