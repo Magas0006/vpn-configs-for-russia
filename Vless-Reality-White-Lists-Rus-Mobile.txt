@@ -1,8 +1,8 @@
-# profile-title: 🏳️ БЕЛЫЕ СПИСКИ 🏳️ WHITE LISTS | CIDR | Mobile-150-(1)
-# profile-update-interval: 1
-# Date/Time: 2026-12-01 / 12:26 (Moscow)
-# Количество: 150
-# For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
+#profile- 👑꧁༺СУНЖА༻꧂👑
+#profile-update-interval: 2
+#announce: base64:8J+VkCDQntCx0L3QvtCy0LvQtdC90L46IDIwMjYtMDUtMjYgMDk6NDIgVVRDCgrwn5OWINCY0L3RgdGC0YDRg9C60YbQuNGPINC/0L7QtNC60LvRjtGH0LXQvdC40Y86CjHvuI/ig6MgINCe0LHQvdC+0LLQuNGC0Ywg0L/QvtC00L/QuNGB0LrRgyAo8J+UhCkgfCAy77iP4oOjICDQn9C40L3QsyDRgdC10YDQstC10YDQvtCyICjwn5WSKQoz77iP4oOjICDQktGL0LHRgNCw0YLRjCDQsdGL0YHRgtGA0YvQuSAo0LzQtdC90YzRiNC1IG1zKSB8IDTvuI/ig6MgINCf0L7QtNC60LvRjtGH0LjRgtGM0YHRjyAo4pyFKQoK
+
+
 
 vless://bbc8e4ce-0e3f-4ba7-b9b4-1d0ac34e83dc@83.166.238.5:443?flow=xtls-rprx-vision&security=reality&sni=fi2.stich.my&fp=firefox&pbk=Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU&sid=305321c34191f1f3#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5B%2ACIDR%5D%20VK
 vless://e460e7b2-a146-4468-87ed-52510b2caae6@168.113.252.102:9831?pbk=bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU&security=reality&serviceName=grpc-tunnel&sid=aa&sni=dl.google.com&type=grpc&fp=firefox#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B%2ACIDR%5D
